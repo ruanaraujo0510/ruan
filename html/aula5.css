@@ -1,0 +1,27 @@
+body{
+    color: black;
+    background-color: rgb(167, 190, 196);
+}
+
+.rodape {
+
+    color: rgb(235, 156, 156);
+    background-color: black;
+    
+}
+
+img{
+    height: 20rem; 
+    width: 40%;
+    border-radius: 10%;
+    margin: 2%;
+}
+
+.alinhar {
+    display: flex;
+    margin: 2px;
+    padding: 2px;
+
+
+}
+

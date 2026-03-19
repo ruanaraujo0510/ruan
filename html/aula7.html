@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="aula7.css">
+</head>
+<body>
+    <nav class="tonav">
+        <a href="https://www.google.com/">Link</a>
+        <a href="partidas">partidas</a>
+        <a href="simulador">simulador</a>
+        <a href="Contato">Contato</a>
+    </nav>
+    <header>
+
+      <section class="hero">
+        <h1>Bem vindo a Betano</h1>
+        <p>Faça suas apostas nos maiores jogos do momento</p>
+      </section>  
+      
+      <section class="partidas">
+        <h2>Partidas de hoje</h2>
+        <div class="Jogo">
+            <p><strong>Flamengo</strong> vs <strong>Cruzeiro</strong></p>
+            <p>odds: Flamengo (1.55) Empate (4.10) Cruzeiro (6.25)</p>
+            <button>Apostar</button>
+        </div>
+        <div class="Jogo2">
+            <p><strong>Fortaleza</strong> vs <strong>São Paulo</strong></p>
+            <p>odds: Fortaleza (2.88) Empate (3.00) São Paulo (2.75)</p>
+            <button>Apostar</button>
+        </div>
+      </section>
+
+      <section class="simulador"> 
+        <h2>Simule sua aposta</h2>
+        
+        <form>
+            <label for="valor">Valor da aposta (R$):</label>
+            <input type="number" id="valor" name="valor" placeholder="Ex: 100">
+
+            <label for="odd">Odd escolhida:</label>
+            <input type="number" step="0.01" id="odd" name="odd" placeholder="Ex: 2.10">
+
+            <button type="button" onclick="simularAposta()">Calcular Retorno</button>
+
+            <p id="resultado"></p>
+        </form>
+           
+      </section>
+    </header>
+    
+</body>
+</html>

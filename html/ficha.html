@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha de RPG</title>
+    <link rel="stylesheet" href="ficha.css">
+</head>
+
+<body>
+    <header class="topo">
+        <section class="conteiner-topo">
+
+            <div class="conteiner-nome-personagem">
+                <p> Nome do jogador</p>
+                <input type="text" >
+            </div>
+
+            <div class="conteiner-nome-jogador">
+                <p>Idade</p>
+                <input type="text">
+            </div>
+
+            <div class="conteiner-pontos-xp">
+                <p>Jogos</p>
+                <input type="text">
+            </div>
+
+            <div class="conteiner-raca">
+                <p>Gols</p>
+                <input type="text">
+            </div>
+
+            <div class="conteiner-classe">
+                <p>Titulos</p>
+                <input type="text">
+            </div>
+
+            <div class="conteiner-alinhamento">
+                <p>Posições</p>
+                <select>
+                    <option>Atacante</option>
+                    <option>Meia</option>
+                    <option>Ponta esquerda</option>
+                </select>
+            </div>
+
+        </section>
+    </header>
+
+    <main class="conteudo">
+        <section class="esquerda">
+
+            <div class="atributo">
+                 <p>PAC</p>
+                <input type="number" id='forBASE'>
+            </div>
+
+            <div class="atributo">
+                <p>SHO</p>
+                <input type="number" id="desBASE">
+            </div>
+
+            <div class="atributo">
+                <p>PAS</p>
+                <input type="number" id='conBASE'>
+            </div>
+
+            <div class="atributo">
+                <p>DRI</p>
+                <input type="number" id='intBASE'>
+            </div>
+
+            <div class="atributo">
+                <p>DEF</p>
+                <input type="number" id='sabBASE'>
+            </div>
+
+            <div class="atributo">
+                <p>PHI</p>
+                <input type="number" id='carBASE'>
+            </div>
+
+        </section>
+
+        <section class="centro">
+
+            <div class="status">
+                <div class="status-item">
+                    <p>Vida</p>
+                    <input type="text">
+                </div>
+
+                <div class="status-item">
+                    <p>Defesa</p>
+                    <input type="text">
+                </div>
+
+                <div class="status-item">
+                    <p>Velocidade</p>
+                    <input type="text">
+                </div>
+            </div>
+
+            <div class="imagem-personagem">
+               <img src="63706.webp" alt="imagem-personagem">
+            </div>
+
+        </section>
+
+        <section class="direita">
+            <h2>Biografia</h2>
+            <textarea cols="40" rows="29"></textarea>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <section class="baixo">
+
+            <div class="equipamentos">
+                <h3>Equipamentos</h3>
+                <textarea cols="80" rows="10"></textarea>
+            </div>
+
+            <div class="caracteristicas">
+                <h3>Habilidades</h3>
+                <textarea cols="80" rows="10"></textarea>
+            </div>
+
+        </section>
+
+        <section class="calculadora">
+
+            <section class="calculo">
+                <button id="btnCalcular">Calcular Atributos</button>
+            </section>
+
+            <div class="grupo-atributo">
+                <label>Força (D20)</label>
+                <input id="forD20" type="text" readonly>
+
+                <label>Destreza (D20)</label>
+                <input id="desD20" type="text" readonly>
+
+                <label>Constituição (D20)</label>
+                <input id="conD20" type="text" readonly>
+
+                <label>Inteligência (D20)</label>
+                <input id="intD20" type="text" readonly>
+
+                <label>Sabedoria (D20)</label>
+                <input id="sabD20" type="text" readonly>
+
+                <label>Carisma (D20)</label>
+                <input id="carD20" type="text" readonly>
+            </div>
+
+            <div class="grupo-modificadores">
+                <label>Modificador Força</label>
+                <input id="forMod" type="text" readonly>
+
+                <label>Modificador Destreza</label>
+                <input id="desMod" type="text" readonly>
+
+                <label>Modificador Constituição</label>
+                <input id="conMod" type="text" readonly>https://codeshare.io/register?saveCodeshare=2KoWd8
+
+                <label>Modificador Inteligência</label>
+                <input id="intMod" type="text" readonly>
+
+                <label>Modificador Sabedoria</label>
+                <input id="sabMod" type="text" readonly>
+
+                <label>Modificador Carisma</label>
+                <input id="carMod" type="text" readonly>
+            </div>
+
+            <div class="grupo-totais">
+                <label>Total Força</label>
+                <input id="forTotal" type="text" readonly>
+
+                <label>Total Destreza</label>
+                <input id="desTotal" type="text" readonly>
+
+                <label>Total Constituição</label>
+                <input id="conTotal" type="text" readonly>
+
+                <label>Total Inteligência</label>
+                <input id="intTotal" type="text" readonly>
+
+                <label>Total Sabedoria</label>
+                <input id="sabTotal" type="text" readonly>
+
+                <label>Total Carisma</label>
+                <input id="carTotal" type="text" readonly>
+            </div>
+
+        </section>
+    </footer>
+
+    <script src="ficha.js"></script>
+</body>
+
+
+

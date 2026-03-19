@@ -1,0 +1,6 @@
+cliente: oii
+chatbot: ola
+cliente: vou bem e voce?
+chatbot: vou bem também
+cliente: & c:/users/pc11c/appdata/local/programs/python/python313/python.exe c:/users/pc11c/onedrive/documentos/ruan/chatnovo.py
+chatbot: & C:/Users/pc11c/AppData/Local/Programs/Python/Python313/python.exe c:/Users/pc11c/OneDrive/Documentos/ruan/chatnovo.py
